@@ -1,6 +1,6 @@
 from fastapi import APIRouter
 from backend.app.schemas.schemas import TodoCreate, TodoCheck, EditItem
-from backend.app.servecies.servecies import (
+from backend.app.services.services import (
     create_ToDo,
     get_All_Task,
     edit_ToDo,
